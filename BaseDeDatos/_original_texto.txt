@@ -1,0 +1,100 @@
+﻿<w:p w14:paraId="2A959565" w14:textId="7AEF5EFC" w:rsidR="00873D56" w:rsidRPr="00873D56" w:rsidRDefault="00873D56" w:rsidP="00873D56"><w:pPr><w:jc w:val="center"/><w:rPr><w:rFonts w:ascii="Abadi" w:hAnsi="Abadi"/><w:sz w:val="36"/><w:szCs w:val="36"/><w:lang w:val="es-MX"/></w:rPr></w:pPr><w:r w:rsidRPr="00873D56"><w:rPr><w:rFonts w:ascii="Abadi" w:hAnsi="Abadi"/><w:sz w:val="36"/><w:szCs w:val="36"/><w:lang w:val="es-MX"/></w:rPr><w:t>Facultad de Tecnología Informática
+Facultad de Tecnología Informática
+AFLOS FILMS
+AFLOS FILMS
+Integrantes:
+Alonso, Agustin
+Fassano, Matias
+López, Damian
+Oviedo, Gaston
+San Martín, Gonzalo
+Docente: SABATO, Santiago Juan
+Integrantes:
+Alonso, Agustin
+Fassano, Matias
+López, Damian
+Oviedo, Gaston
+San Martín, Gonzalo
+Docente: SABATO, Santiago Juan
+### INDICE
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> TOC \o "1-3" \h \z \u </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:hyperlink w:anchor="_Toc231762142" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>Trabajo Práctico – Desarrollo de Sitio Web</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762142 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>2
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762143" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>Plataforma de Servicios de Creación de Contenido Automotriz</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762143 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>2
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762144" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>1. Idea del Proyecto</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762144 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>2
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762145" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>2. Beneficios del Sistema</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762145 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>2
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762146" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:noProof/></w:rPr><w:t>2.1 Beneficios para el cliente</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762146 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>2
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762147" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:noProof/></w:rPr><w:t>2.2 Beneficios para el proveedor</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762147 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>3
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762148" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>3.1 Información General del Servicio</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762148 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>3
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762149" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>3.2 Visualización de Productos, Servicios y Tiers de Precio</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762149 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>3
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762150" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>3.3 Sistema de Agenda y Disponibilidad</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762150 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>4
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762151" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>3.4 Sistema de Reserva</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762151 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>5
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762152" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>3.5 Entrega del Producto</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762152 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>5
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762153" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>4. Requisitos No Funcionales</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762153 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>5
+<w:tab w:val="right" w:leader="dot" w:pos="9019"/></w:tabs><w:rPr><w:noProof/></w:rPr></w:pPr><w:hyperlink w:anchor="_Toc231762154" w:history="1"><w:r w:rsidRPr="00ED7445"><w:rPr><w:rStyle w:val="Hipervnculo"/><w:b/><w:bCs/><w:noProof/></w:rPr><w:t>5. Conclusión</w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:instrText xml:space="preserve"> PAGEREF _Toc231762154 \h </w:instrText></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:rPr><w:noProof/><w:webHidden/></w:rPr><w:t>6
+### Trabajo Práctico Desarrollo de Sitio Web
+### Plataforma de Servicios de Creación de Contenido Automotriz
+### 1. Idea del Proyecto
+El proyecto consiste en el desarrollo de una página web destinada a ofrecer servicios de creación de contenido audiovisual enfocado en automóviles. La idea surge a partir de una necesidad real de centralizar la oferta de servicios de un creador de contenido, permitiendo mostrar de forma clara qué se ofrece, cuánto cuesta y cómo contratarlo.
+Actualmente, este tipo de servicios suele manejarse a través de redes sociales o mensajes privados, lo que genera desorden, pérdida de oportunidades y repetición constante de información. Por eso, la web busca resolver este problema funcionando como un punto único donde el usuario pueda entender rápidamente la propuesta de valor y avanzar hacia la contratación.
+El sitio estará orientado a transmitir una estética moderna, cinematográfica y profesional, alineada con el tipo de contenido que se produce, y tendrá como objetivo principal facilitar la conversión de interesados en clientes.
+### 2. Beneficios del Sistema
+### 2.1 Beneficios para el cliente
+Desde el punto de vista del cliente, la principal ventaja es la claridad. La web permite acceder fácilmente a toda la información relevante, como los tipos de servicios disponibles, qué incluye cada uno, sus precios y las condiciones de contratación. Esto evita confusiones y mejora la experiencia del usuario, que puede tomar una decisión más rápida y con mayor confianza. Además, el hecho de poder ver la disponibilidad y reservar directamente simplifica mucho el proceso, reduciendo la fricción que suele existir en este tipo de servicios.
+### 2.2 Beneficios para el proveedor
+Por otro lado, para el proveedor del servicio, la plataforma representa una mejora importante en la organización y profesionalización del negocio. Al tener toda la información estructurada, se reducen las consultas repetitivas y se optimiza el tiempo. También permite ordenar mejor la agenda, definir reglas claras de disponibilidad y mejorar la imagen de marca, posicionándose como un creador de contenido más serio y confiable. A largo plazo, esto puede traducirse en una mayor cantidad de clientes y mejores oportunidades comerciales.
+### 3. Funcionalidades y Requerimientos
+### 3.1 Información General del Servicio
+El sistema debe mostrar:
+Descripción del servicio de creación de contenido
+Estilo visual del contenido (cinematográfico, dinámico, automotriz)
+Ubicación de trabajo:
+Puerto Madero
+Vicente López
+Condiciones generales:
+Reserva mediante seña
+Tiempo de entrega
+Forma de pago
+### 3.2 Visualización de Productos, Servicios y Tiers de Precio
+El sistema debe incluir una sección clara con los paquetes disponibles, diferenciando entre productos audiovisuales y servicios adicionales vinculados a la comercialización del vehículo.
+Dentro de los productos de creación de contenido se encuentran los siguientes paquetes:
+Pack Rolling Duración: 30-45 minutos Tomas: en movimiento y estáticas Entrega: 1 producto audiovisual en formato vertical editado en alta calidad Precio: ARS 150.000
+Pack Pro Duración: hasta 2 horas Tomas: múltiples ángulos + estáticas + movimiento Entrega: 1 producto audiovisual en formato vertical editado en alta calidad Precio: ARS 300.000
+Pack Elite Duración: 2 a 3 horas Tomas: múltiples locaciones y estilos Entregas:
+1 producto audiovisual en formato horizontal cinematográfico
+1 producto audiovisual en formato vertical Incluye: mención en redes Precio: ARS 500.000
+Además, el sistema debe contemplar un servicio adicional orientado a la venta del vehículo:
+Servicio de Publicación y Venta del VehículoEste servicio consiste en la publicación del vehículo en las redes del creador, acompañado de productos audiovisuales y una estrategia de visibilidad orientada a generar interés en potenciales compradores. El objetivo es aprovechar el alcance y la audiencia del creador para facilitar la venta del vehículo.
+En este caso, el modelo de monetización no es un precio fijo, sino una comisión del 1% sobre el valor final de venta del vehículo.
+Este servicio puede contratarse de forma independiente o en conjunto con alguno de los productos audiovisuales, potenciando el impacto de la publicación.
+### 3.3 Sistema de Agenda y Disponibilidad
+El sistema debe permitir visualizar disponibilidad según reglas del proveedor:
+Sábados y domingos (horario diurno)
+Martes (horario nocturno)
+Funcionalidades:
+Mostrar calendario con fechas disponibles
+Seleccionar día y horario
+Evitar reservas fuera de los días permitidos
+### 3.4 Sistema de Reserva
+El usuario debe poder:
+Seleccionar un paquete
+Elegir fecha y horario
+Completar datos de contacto
+Condiciones:
+La reserva se confirma mediante una seña de ARS 50.000
+El sistema debe permitir indicar que la reserva queda pendiente hasta aprobación manual
+### 3.5 Entrega del Producto
+El sistema debe informar:
+Tiempo de entrega: hasta 7 días
+Preview previo antes de la entrega final
+Prioridad de entrega para Pack Elite3.6 Sección de Contacto
+Debe incluir:
+Formulario de contacto
+Posibilidad de consultas previas a la contratación
+Canales adicionales (ej: Instagram o WhatsApp – opcional)
+### 4. Requisitos No Funcionales
+Diseño moderno, visual y orientado a contenido audiovisual
+Experiencia mobile-first (la mayoría de usuarios vendrán de redes sociales)
+Navegación simple e intuitiva
+Carga rápida de contenido multimedia
+Estética alineada con branding personal (filmmaker / automotriz)
+### 5. Conclusión
+En conclusión, el desarrollo de esta página web permite transformar un servicio que actualmente se maneja de forma informal en una propuesta más estructurada, profesional y escalable. La plataforma no solo mejora la experiencia del cliente, sino que también optimiza la gestión del proveedor, permitiendo ahorrar tiempo, ordenar procesos y potenciar el crecimiento del negocio.

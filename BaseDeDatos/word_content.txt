@@ -1,0 +1,159 @@
+#TABLES
+T|HIST|Versión;Fecha;Autor;Descripción
+R|1.0;-;Equipo AFLOS Films;Versión inicial: idea, beneficios y funcionalidades.
+R|2.0;-;Equipo AFLOS Films;Arquitectura por capas, modelo de datos y casos de uso.
+R|3.0;-;Equipo AFLOS Films;Implementación en 5 proyectos (BE, BLL, DAL, Servicios, GUI) y entregas.
+E
+T|RF|ID;Requisito
+R|RF01;El sistema permite registrar un nuevo usuario con rol Cliente.
+R|RF02;El sistema permite iniciar sesión validando usuario y contraseña.
+R|RF03;El sistema muestra el menú según los permisos del rol del usuario.
+R|RF04;El sistema lista los servicios disponibles con su descripción y precio.
+R|RF05;El cliente puede crear una reserva indicando servicio, fecha, hora, ubicación y vehículo.
+R|RF06;El sistema valida que la fecha de la sesión sea posterior a la fecha actual.
+R|RF07;El cliente puede consultar el historial y el estado de sus reservas.
+R|RF08;El administrador puede cambiar el estado de una reserva.
+R|RF09;El administrador puede asignar un creador y un editor a una reserva.
+R|RF10;El creador o editor puede ver sus reservas asignadas y subir una entrega.
+R|RF11;El cliente puede ver la entrega asociada a su reserva.
+R|RF12;El sistema registra en la bitácora las acciones relevantes.
+R|RF13;El administrador puede ver el listado de usuarios y sus roles.
+E
+#BODY
+H1|Trabajo Práctico – Desarrollo de Sitio Web
+H2|Plataforma de Servicios de Creación de Contenido Automotriz
+H2|Historial de Revisión
+MARK|HIST
+H2|1. Descripción de la Empresa
+P|El proyecto consiste en el desarrollo de una página web destinada a ofrecer servicios de creación de contenido audiovisual enfocado en automóviles. La idea surge a partir de una necesidad real de centralizar la oferta de servicios de un creador de contenido, permitiendo mostrar de forma clara qué se ofrece, cuánto cuesta y cómo contratarlo.
+P|Actualmente, este tipo de servicios suele manejarse a través de redes sociales o mensajes privados, lo que genera desorden, pérdida de oportunidades y repetición constante de información. Por eso, la web busca resolver este problema funcionando como un punto único donde el usuario pueda entender rápidamente la propuesta de valor y avanzar hacia la contratación.
+P|El sitio estará orientado a transmitir una estética moderna, cinematográfica y profesional, alineada con el tipo de contenido que se produce, y tendrá como objetivo principal facilitar la conversión de interesados en clientes.
+H2|2. Beneficios del Sistema
+H3|2.1 Beneficios para el cliente
+P|Desde el punto de vista del cliente, la principal ventaja es la claridad. La web permite acceder fácilmente a toda la información relevante, como los tipos de servicios disponibles, qué incluye cada uno, sus precios y las condiciones de contratación. Esto evita confusiones y mejora la experiencia del usuario, que puede tomar una decisión más rápida y con mayor confianza. Además, el hecho de poder ver la disponibilidad y reservar directamente simplifica mucho el proceso, reduciendo la fricción que suele existir en este tipo de servicios.
+H3|2.2 Beneficios para el proveedor
+P|Por otro lado, para el proveedor del servicio, la plataforma representa una mejora importante en la organización y profesionalización del negocio. Al tener toda la información estructurada, se reducen las consultas repetitivas y se optimiza el tiempo. También permite ordenar mejor la agenda, definir reglas claras de disponibilidad y mejorar la imagen de marca, posicionándose como un creador de contenido más serio y confiable. A largo plazo, esto puede traducirse en una mayor cantidad de clientes y mejores oportunidades comerciales.
+H2|3. Funcionalidades del Sistema
+H3|3.1 Información General del Servicio
+P|El sistema debe mostrar:
+B|Descripción del servicio de creación de contenido.
+B|Estilo visual del contenido (cinematográfico, dinámico, automotriz).
+B|Ubicación de trabajo: Puerto Madero y Vicente López.
+B|Condiciones generales: reserva mediante seña, tiempo de entrega y forma de pago.
+H3|3.2 Visualización de Productos, Servicios y Precios
+P|El sistema debe incluir una sección clara con los paquetes disponibles, diferenciando entre productos audiovisuales y servicios adicionales vinculados a la comercialización del vehículo. Dentro de los productos de creación de contenido se encuentran los siguientes paquetes:
+B|Pack Rolling — Duración: 30-45 minutos. Tomas en movimiento y estáticas. Entrega: 1 video vertical editado en alta calidad. Precio: ARS 150.000.
+B|Pack Pro — Duración: hasta 2 horas. Tomas múltiples (ángulos, estáticas y movimiento). Entrega: 1 video vertical editado en alta calidad. Precio: ARS 300.000.
+B|Pack Elite — Duración: 2 a 3 horas. Múltiples locaciones y estilos. Entrega: 1 video horizontal cinematográfico y 1 video vertical. Incluye mención en redes. Precio: ARS 500.000.
+P|Además, el sistema contempla un servicio adicional orientado a la venta del vehículo. El Servicio de Publicación y Venta del Vehículo consiste en la publicación del vehículo en las redes del creador, acompañado de productos audiovisuales y una estrategia de visibilidad orientada a generar interés en potenciales compradores. En este caso, el modelo de monetización no es un precio fijo, sino una comisión del 1% sobre el valor final de venta del vehículo. Puede contratarse de forma independiente o junto con alguno de los paquetes audiovisuales.
+H3|3.3 Sistema de Agenda y Disponibilidad
+P|El sistema debe permitir visualizar la disponibilidad según las reglas del proveedor:
+B|Sábados y domingos (horario diurno).
+B|Martes (horario nocturno).
+P|Funcionalidades de la agenda:
+B|Mostrar un calendario con las fechas disponibles.
+B|Seleccionar día y horario.
+B|Evitar reservas fuera de los días permitidos.
+H3|3.4 Sistema de Reserva
+P|El usuario debe poder seleccionar un paquete, elegir fecha y horario y completar sus datos de contacto. Condiciones de la reserva:
+B|La reserva se confirma mediante una seña de ARS 50.000.
+B|La reserva queda pendiente hasta su aprobación manual.
+H3|3.5 Entrega del Producto
+P|El sistema debe informar al cliente sobre la entrega del contenido:
+B|Tiempo de entrega: hasta 7 días.
+B|Preview previo antes de la entrega final.
+B|Prioridad de entrega para el Pack Elite.
+H3|3.6 Sección de Contacto
+P|La sección de contacto debe incluir:
+B|Formulario de contacto.
+B|Posibilidad de consultas previas a la contratación.
+B|Canales adicionales (por ejemplo, Instagram o WhatsApp – opcional).
+H2|4. Requisitos Funcionales
+P|La siguiente tabla resume los requisitos funcionales identificados e implementados en el sistema.
+MARK|RF
+H2|5. Requisitos No Funcionales
+B|Diseño moderno, visual y orientado a contenido audiovisual.
+B|Experiencia mobile-first (la mayoría de los usuarios provienen de redes sociales).
+B|Navegación simple e intuitiva.
+B|Carga rápida de contenido multimedia.
+B|Estética alineada con el branding personal (filmmaker / automotriz).
+B|El acceso a datos utiliza consultas parametrizadas para prevenir inyección SQL.
+B|Arquitectura en capas implementada como proyectos separados (BE, BLL, DAL, Servicios y GUI).
+H2|6. Mapa del Sitio
+P|El sitio se organiza en las siguientes páginas, que se muestran u ocultan según el rol del usuario:
+B|default.aspx: página de inicio con el menú según el rol.
+B|login.aspx y registro.aspx: inicio de sesión y alta de nuevos clientes.
+B|servicios.aspx y reservar.aspx: ver los packs y reservar una sesión.
+B|misreservas.aspx y entregas.aspx: historial de reservas y contenido entregado.
+B|gestionreservas.aspx: gestión de reservas y asignación de equipo (Administrador).
+B|misasignaciones.aspx: reservas asignadas y carga de entregas (Creador/Editor).
+B|configuracion.aspx y bitacora.aspx: usuarios y auditoría (Administrador).
+H2|7. Arquitectura por Capas
+P|El sistema sigue una arquitectura en capas, implementada como cinco proyectos separados dentro de una misma solución. Cada capa tiene una responsabilidad clara y solo se comunica con la capa inmediata inferior.
+B|GUI (PWB_2026): proyecto web ASP.NET WebForms. Contiene las páginas .aspx y su código; muestra la información y captura las acciones del usuario. No contiene SQL ni lógica de negocio.
+B|BLL (Business Logic Layer): concentra las reglas de negocio y las validaciones. No accede directamente a la base de datos.
+B|DAL (Data Access Layer): ejecuta las consultas contra SQL Server mediante ADO.NET, siempre con consultas parametrizadas.
+B|BE (Business Entities): entidades del dominio (Usuario, Servicio, Reserva, Entrega, Bitácora, Permiso).
+B|Servicios: servicios transversales, como la conexión a la base de datos (SqlConector).
+P|El flujo típico es GUI hacia BLL, BLL hacia DAL y DAL hacia la base de datos, usando las entidades de BE; la respuesta vuelve por el mismo camino en sentido inverso.
+H3|7.1 Patrón Composite de Permisos
+P|Los permisos se modelan con el patrón Composite. Un Permiso puede ser simple (una acción concreta como Reservas o Bitacora) o compuesto (PermisoCompuesto, que agrupa varios permisos y representa un rol como Administrador o Cliente). El método TienePermiso recorre recursivamente la estructura para determinar si un rol incluye una acción.
+H2|8. Estructura de la Solución
+P|La solución PWB_2026 está compuesta por cinco proyectos:
+B|BE: Usuario, Servicio, Reserva, Entrega, Bitacora, UsuarioPermiso, Permiso y PermisoCompuesto.
+B|Servicios: SqlConector (conexión a SQL Server).
+B|DAL: UsuarioAD, ServicioDAL, ReservaDAL, EntregaDAL, BitacoraDAL, PermisoDAL, PermisoComponenteDAL, UsuarioPermisoDAL y ORMPermisos. Referencia a BE y Servicios.
+B|BLL: UsuarioBLL, ServicioBLL, ReservaBLL, EntregaBLL, BitacoraBLL, PermisoBLL y UsuarioPermisoBLL. Referencia a BE y DAL.
+B|GUI (PWB_2026): las páginas .aspx y su código. Referencia a las cuatro bibliotecas.
+H2|9. Modelo Entidad-Relación (DER)
+P|El modelo está compuesto por ocho tablas: Usuario, Permiso, Permiso_Componente, Usuario_Permiso, Bitacora, Servicio, Reserva y Entrega. Las relaciones principales son las siguientes:
+B|Un Usuario genera muchos registros de Bitácora (1 a N).
+B|Usuario y Permiso se relacionan N a M a través de Usuario_Permiso (asignación de rol).
+B|Un Permiso compuesto agrupa varios permisos mediante Permiso_Componente (autorrelación).
+B|Un Servicio puede estar en muchas Reservas (1 a N).
+B|Un Cliente puede tener muchas Reservas; cada Reserva puede tener un Creador y un Editor opcionales.
+B|Una Reserva puede tener muchas Entregas, cada una con un usuario responsable.
+P|[ Insertar aquí la imagen del DER exportada desde Draw.io. ]
+H2|10. Casos de Uso
+P|Los actores del sistema son: Visitante, Cliente, Administrador, Creador y Editor.
+B|Visitante: ver servicios, registrarse e iniciar sesión.
+B|Cliente: reservar sesión, consultar sus reservas y ver la entrega.
+B|Administrador: gestionar reservas, asignar creador y editor, gestionar usuarios y consultar la bitácora.
+B|Creador y Editor: ver sus asignaciones y subir entregas.
+P|[ Insertar aquí la imagen del diagrama de casos de uso exportada desde Draw.io. ]
+H2|11. Especificaciones de Casos de Uso
+H3|11.1 Iniciar sesión
+P|Actor: Usuario. Precondición: el usuario está registrado. Flujo: ingresa sus credenciales; el sistema las valida, asigna el rol correspondiente, guarda la sesión y registra el ingreso en la bitácora. Si las credenciales son incorrectas, se muestra un mensaje de error.
+H3|11.2 Reservar sesión
+P|Actor: Cliente. Precondición: el cliente inició sesión. Flujo: selecciona un servicio, ingresa fecha, hora, ubicación y datos del vehículo; el sistema valida que la fecha sea futura y crea la reserva en estado Pendiente, registrando la acción en la bitácora.
+H3|11.3 Asignar creador y editor
+P|Actor: Administrador. Flujo: selecciona una reserva, elige un creador y un editor de las listas; el sistema actualiza la reserva con el equipo asignado y la deja en estado Asignada.
+H3|11.4 Subir entrega
+P|Actor: Creador o Editor. Precondición: tiene reservas asignadas. Flujo: selecciona una reserva, carga el link del contenido y observaciones; el sistema valida el link, guarda la entrega y deja la reserva en estado Completada.
+H2|12. Diagramas de Clases
+P|Los diagramas de clases muestran las clases de cada capa (entidades de BE, lógica de BLL y acceso a datos de DAL) con sus atributos y métodos, y las relaciones entre ellas.
+P|[ Insertar aquí la imagen del diagrama de clases exportada desde Draw.io. ]
+H2|13. Diagramas de Secuencia
+P|Los diagramas de secuencia muestran el intercambio de mensajes entre los objetos para los procesos principales: inicio de sesión, reserva, gestión de la reserva, asignación de equipo y entrega del contenido.
+P|[ Insertar aquí las imágenes de los diagramas de secuencia exportadas desde Draw.io. ]
+H2|14. Capturas de Pantalla
+P|A continuación se muestran capturas de las principales pantallas del sistema en funcionamiento.
+IMG|01_login.png|Figura 1. Inicio de sesión.
+IMG|03_registro.png|Figura 2. Registro de un nuevo cliente.
+IMG|02_servicios.png|Figura 3. Listado de servicios (packs) disponibles.
+IMG|05_reservar.png|Figura 4. Formulario de reserva de una sesión.
+IMG|06_misreservas.png|Figura 5. Historial de reservas del cliente.
+IMG|04_inicio_admin.png|Figura 6. Página de inicio con el menú según el rol (Administrador).
+IMG|07_gestionreservas.png|Figura 7. Gestión de reservas y asignación de equipo (Administrador).
+IMG|08_misasignaciones.png|Figura 8. Asignaciones y carga de entregas (Creador/Editor).
+IMG|09_bitacora.png|Figura 9. Bitácora de acciones del sistema.
+IMG|10_configuracion.png|Figura 10. Configuración: usuarios y roles.
+H2|15. Anexo de Código
+P|Se incluye el código fuente de los archivos más representativos, mostrando una funcionalidad completa (la reserva) a través de todas las capas de la arquitectura.
+CODE|15.1 Entidad Reserva — proyecto BE|BE\Reserva.cs
+CODE|15.2 Lógica de negocio — proyecto BLL|BLL\ReservaBLL.cs
+CODE|15.3 Acceso a datos — proyecto DAL|DAL\ReservaDAL.cs
+CODE|15.4 Página de reserva — proyecto GUI|PWB_2026\reservar.aspx
+CODE|15.5 Código de la página — proyecto GUI|PWB_2026\reservar.aspx.cs
+H2|16. Conclusión
+P|En conclusión, el desarrollo de esta página web permite transformar un servicio que actualmente se maneja de forma informal en una propuesta más estructurada, profesional y escalable. La plataforma no solo mejora la experiencia del cliente, sino que también optimiza la gestión del proveedor, permitiendo ahorrar tiempo, ordenar procesos y potenciar el crecimiento del negocio. La separación en capas y proyectos (BE, BLL, DAL, Servicios y GUI) facilita el mantenimiento y deja el sistema preparado para incorporar nuevas funcionalidades.
